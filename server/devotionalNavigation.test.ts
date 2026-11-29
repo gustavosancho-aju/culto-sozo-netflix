@@ -19,7 +19,8 @@ describe('devotional links and day navigation', () => {
     expect(neighborDate('2026-11-16', -1)).toBe('2026-11-15');
     expect(neighborDate('2026-11-22', 1)).toBe('2026-11-23');
     expect(neighborDate('2026-11-23', -1)).toBe('2026-11-22');
-    expect(neighborDate('2026-11-29', 1)).toBeUndefined();
+    expect(neighborDate('2026-11-29', 1)).toBe('2026-11-30');
+    expect(neighborDate('2026-12-06', 1)).toBeUndefined();
     expect(resolveDevotionalDate('', '2026-11-23')).toBe('2026-11-23');
     expect(resolveDevotionalDate('', '2026-11-16')).toBe('2026-11-16');
     expect(resolveDevotionalDate('', '2026-11-09')).toBe('2026-11-09');

@@ -5268,6 +5268,94 @@ export const devotionalWeeks: DevotionalWeek[] = [
       }
     }
   },
+  {
+    "number": 5,
+    "startsOn": "2026-11-30",
+    "theme": "Os Segredos de uma Vida Próspera",
+    "seriesId": "os-segredos-de-uma-vida-prospera-2026",
+    "devotionals": {
+      "2026-11-30": {
+        "format": "document",
+        "label": "OS SEGREDOS DE UMA VIDA PRÓSPERA — DEVOCIONAL | SEMANA 5 — DIA 1",
+        "title": "QUANDO SOFREMOS ANTECIPADAMENTE POR AQUILO QUE AINDA NÃO ACONTECEU",
+        "sections": [
+          {
+            "title": "TEXTO-CHAVE",
+            "kind": "verse",
+            "paragraphs": [
+              "“Portanto, não se preocupem com o amanhã, pois o amanhã trará as suas próprias preocupações. Basta a cada dia o seu próprio mal.” (Mateus 6:34)"
+            ]
+          },
+          {
+            "title": "PARA COMEÇAR",
+            "kind": "text",
+            "paragraphs": [
+              "Quantas vezes você já experimentou o sofrimento de uma situação que nunca chegou a acontecer?",
+              "Existem pessoas que, mesmo atravessando uma estação de estabilidade financeira, não conseguem desfrutar daquilo que estão vivendo porque sua mente está constantemente ocupada com dificuldades que poderão surgir no futuro.",
+              "Elas não estão necessariamente enfrentando uma crise, mas emocionalmente já começaram a vivê-la."
+            ]
+          },
+          {
+            "title": "DEVOCIONAL",
+            "kind": "text",
+            "paragraphs": [
+              "Na quinta mensagem da nossa série, aprendemos que Jacó saiu de sua casa em direção a um futuro desconhecido. Em Betel, Deus não lhe revelou todos os acontecimentos que enfrentaria, mas lhe assegurou sua presença e seu cuidado durante a caminhada.",
+              "Essa experiência nos conduz a uma dimensão importante do ensino de Jesus em Mateus 6:34: precisamos aprender a viver as responsabilidades de cada dia sem antecipar emocionalmente as dificuldades do amanhã.",
+              "Jesus não está condenando o planejamento. Ele está nos ensinando a reconhecer os limites daquilo que precisamos enfrentar no presente. Existe uma diferença entre preparar-se para uma possibilidade futura e começar a experimentar, emocionalmente, o sofrimento que aquela possibilidade poderia produzir.",
+              "Planejar o amanhã é uma expressão de responsabilidade, sofrer antecipadamente por ele pode nos impedir de viver plenamente o hoje.",
+              "Imagine uma pessoa que possui um pequeno negócio e percebe uma redução nas vendas durante determinado mês. Embora ainda tenha condições de cumprir seus compromissos, começa a imaginar que perderá seus clientes, precisará fechar a empresa e não conseguirá mais sustentar sua família.",
+              "Antes mesmo de avaliar os dados disponíveis e identificar possíveis soluções, sua mente já percorreu uma sequência de acontecimentos desfavoráveis. Ao chegar em casa, não consegue desfrutar da companhia da família, descansar ou reconhecer aquilo que ainda está funcionando em sua vida.",
+              "Uma dificuldade presente, que exigia avaliação e algumas decisões, transformou-se em uma sucessão de sofrimentos futuros.",
+              "Na psicologia, esse padrão de pensamento é conhecido como catastrofização. A pessoa interpreta uma situação a partir dos piores desdobramentos possíveis e passa a reagir emocionalmente como se eles já fossem uma realidade.",
+              "Essa maneira de pensar pode estar relacionada a experiências nas quais acontecimentos dolorosos surgiram inesperadamente. Algumas pessoas aprenderam a antecipar problemas porque acreditam que, se conseguirem imaginar tudo o que poderá dar errado, estarão emocionalmente mais preparadas para enfrentar qualquer dificuldade.",
+              "Entretanto, imaginar repetidamente uma perda não significa estar mais preparado para enfrentá-la. Muitas vezes, significa apenas experimentar sofrimento antes que exista uma situação concreta que o justifique.",
+              "A antecipação do sofrimento pode roubar de nós a capacidade de desfrutar da provisão que já estamos experimentando.",
+              "Em Êxodo 16:4–21, encontramos um princípio que amplia essa compreensão. Durante a caminhada pelo deserto, Deus orientou os israelitas a recolherem diariamente o maná necessário para seu sustento, com uma orientação específica de recolher uma porção dobrada antes do sábado.",
+              "Aquela experiência não estabelece uma proibição de construir reservas financeiras. Seu propósito era ensinar Israel a desenvolver uma relação diária de dependência e obediência ao Senhor.",
+              "O povo precisava aprender a receber a provisão de cada dia sem transformar as necessidades do amanhã em motivo de desobediência no presente.",
+              "Essa mesma verdade precisa alcançar nossa alma. Deus não exige que tenhamos hoje todas as respostas para as situações que enfrentaremos no futuro. Ele nos convida a buscar sabedoria para as responsabilidades presentes e confiar que sua presença continuará conosco nas próximas etapas da caminhada.",
+              "Talvez hoje o Espírito Santo queira mostrar que você tem utilizado grande parte da sua energia emocional tentando resolver situações que ainda não existem. Enquanto isso, tem deixado de desfrutar da família, das oportunidades, do descanso e das conquistas que fazem parte da sua realidade atual.",
+              "Aprenda a distinguir aquilo que exige uma providência hoje daquilo que representa apenas uma possibilidade futura. Você pode planejar com responsabilidade sem transformar cada incerteza em uma experiência antecipada de sofrimento.",
+              "Jacó não recebeu em Betel todas as respostas sobre os próximos vinte anos da sua vida. Ele recebeu uma promessa de presença que o acompanharia durante aqueles anos.",
+              "A maturidade espiritual também se manifesta na capacidade de viver plenamente o presente, sem exigir que Deus nos revele antecipadamente todas as respostas sobre o futuro."
+            ]
+          },
+          {
+            "title": "PERGUNTE AO SEU CORAÇÃO",
+            "kind": "questions",
+            "paragraphs": [
+              "Tenho sofrido emocionalmente por situações financeiras que ainda não aconteceram?",
+              "Acredito que imaginar os piores acontecimentos possíveis me tornará mais preparado para enfrentá-los?",
+              "O que tenho deixado de desfrutar no presente porque minha mente está constantemente ocupada com o amanhã?"
+            ]
+          },
+          {
+            "title": "PRÁTICA DO DIA",
+            "kind": "text",
+            "paragraphs": [
+              "Identifique uma preocupação recorrente com o futuro e pergunte a si mesmo: “Isso é uma realidade que exige uma providência hoje ou uma possibilidade que estou antecipando emocionalmente?”",
+              "Assuma a responsabilidade pelo que pode fazer agora e apresente ao Senhor aquilo que ainda não está ao seu alcance."
+            ]
+          },
+          {
+            "title": "ORAÇÃO",
+            "kind": "text",
+            "paragraphs": [
+              "Pai, ensina-me a viver plenamente cada dia. Cura em mim a necessidade de antecipar sofrimentos como forma de proteção. Renuncio à mentira de que preciso imaginar todas as dificuldades futuras para estar preparado. Dá-me sabedoria para administrar o presente e descansar na certeza da Tua presença no amanhã.",
+              "Em nome de Jesus, amém."
+            ]
+          },
+          {
+            "title": "FRASE PARA LEVAR COM VOCÊ",
+            "kind": "takeaway",
+            "paragraphs": [
+              "NÃO PERMITA QUE O SOFRIMENTO DE UM AMANHÃ QUE AINDA NÃO CHEGOU ROUBE A ALEGRIA DA PROVISÃO QUE DEUS LHE PERMITE EXPERIMENTAR HOJE."
+            ]
+          }
+        ]
+      }
+    }
+  },
 ];
 
 export const weekDays = ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado', 'Domingo'] as const;

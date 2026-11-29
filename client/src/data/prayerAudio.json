@@ -558,5 +558,21 @@
       "model": "microsoft/mai-voice-2.1-flash",
       "voice": "pt-BR-Caio:MAI-Voice-2.1-Flash"
     }
+  },
+  "2026-11-30": {
+    "feminina": {
+      "src": "/audio/oracoes/2026-11-30-bea8e023ba2fe962.mp3",
+      "text": "Pai, ensina-me a viver plenamente cada dia. Cura em mim a necessidade de antecipar sofrimentos como forma de proteção. Renuncio à mentira de que preciso imaginar todas as dificuldades futuras para estar preparado. Dá-me sabedoria para administrar o presente e descansar na certeza da Tua presença no amanhã.\n\nEm nome de Jesus, amém.",
+      "textHash": "e4456b48b4ba5138ffaf661c1e7a61230ec1f62404d29581757a53aa254b194e",
+      "model": "microsoft/mai-voice-2.1-flash",
+      "voice": "pt-BR-Luana:MAI-Voice-2.1-Flash"
+    },
+    "masculina": {
+      "src": "/audio/oracoes/2026-11-30-a3a1630685023a57.mp3",
+      "text": "Pai, ensina-me a viver plenamente cada dia. Cura em mim a necessidade de antecipar sofrimentos como forma de proteção. Renuncio à mentira de que preciso imaginar todas as dificuldades futuras para estar preparado. Dá-me sabedoria para administrar o presente e descansar na certeza da Tua presença no amanhã.\n\nEm nome de Jesus, amém.",
+      "textHash": "e4456b48b4ba5138ffaf661c1e7a61230ec1f62404d29581757a53aa254b194e",
+      "model": "microsoft/mai-voice-2.1-flash",
+      "voice": "pt-BR-Caio:MAI-Voice-2.1-Flash"
+    }
   }
 }
