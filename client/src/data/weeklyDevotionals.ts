@@ -5353,6 +5353,157 @@ export const devotionalWeeks: DevotionalWeek[] = [
             ]
           }
         ]
+      },
+      "2026-12-01": {
+        "format": "document",
+        "label": "OS SEGREDOS DE UMA VIDA PRÓSPERA — DEVOCIONAL | SEMANA 5 — DIA 2",
+        "title": "QUANDO PRECISAMOS APRENDER A RECEBER CUIDADO",
+        "sections": [
+          {
+            "title": "TEXTO-CHAVE",
+            "kind": "verse",
+            "paragraphs": [
+              "“O anjo do Senhor voltou, tocou nele e disse: ‘Levante-se e coma, pois a sua viagem será muito longa’.” (1 Reis 19:7)"
+            ]
+          },
+          {
+            "title": "PARA COMEÇAR",
+            "kind": "text",
+            "paragraphs": [
+              "Você possui a mesma facilidade para receber cuidado que possui para cuidar de outras pessoas?",
+              "Existem pessoas que desenvolveram uma grande capacidade de assumir responsabilidades, solucionar problemas e suprir as necessidades daqueles que estão ao seu redor. Entretanto, quando são elas que precisam de ajuda, encontram dificuldade para reconhecer suas limitações e permitir que alguém cuide delas."
+            ]
+          },
+          {
+            "title": "DEVOCIONAL",
+            "kind": "text",
+            "paragraphs": [
+              "Na quinta mensagem da nossa série, aprendemos que Deus prometeu a Jacó não apenas sua presença, mas também seu cuidado durante toda a caminhada. Entretanto, para experimentarmos plenamente essa dimensão do relacionamento com o Pai, precisamos desenvolver a capacidade de sermos cuidados.",
+              "Em 1 Reis 19, encontramos Elias atravessando um momento de profundo esgotamento. Depois de experimentar uma extraordinária manifestação do poder de Deus no monte Carmelo, o profeta recebeu uma ameaça de Jezabel e fugiu para o deserto. Ali, emocionalmente abatido, chegou a pedir a morte.",
+              "O que chama nossa atenção nessa passagem é a maneira como Deus respondeu à condição de Elias. Antes de lhe apresentar novas responsabilidades ou orientações sobre sua missão, o Senhor providenciou alimento, água e descanso.",
+              "Deus reconheceu as necessidades daquele homem que havia sido instrumento de tantas manifestações do seu poder.",
+              "A capacidade de realizar grandes coisas para Deus não elimina nossa necessidade de receber cuidado de Deus.",
+              "Essa verdade precisa alcançar também nossa relação com o trabalho e com as responsabilidades financeiras. Algumas pessoas assumiram tão intensamente a função de provedoras que começaram a acreditar que não possuem o direito de apresentar necessidades. Sentem que precisam estar sempre disponíveis, produtivas e preparadas para resolver qualquer problema.",
+              "Imagine uma pessoa que, desde muito jovem, precisou contribuir financeiramente com sua família. Aprendeu a trabalhar, assumir compromissos e encontrar soluções sem depender de ninguém. Na vida adulta, mesmo cercada de pessoas dispostas a ajudá-la, continua assumindo responsabilidades que poderiam ser compartilhadas. Quando alguém lhe oferece ajuda, sente-se desconfortável, como se aceitá-la representasse uma demonstração de incapacidade.",
+              "Essa dificuldade pode estar relacionada a uma identidade construída em torno da função de cuidar e prover. A pessoa se acostumou tanto a ser necessária para os outros que já não consegue reconhecer suas próprias necessidades sem experimentar sentimentos de culpa ou inadequação.",
+              "Quando nossa identidade está excessivamente associada à capacidade de prover, receber cuidado pode ser interpretado como uma ameaça ao nosso valor.",
+              "Entretanto, nossa identidade no Reino não começa naquilo que somos capazes de realizar, mas na nossa condição de filhos amados de Deus.",
+              "Em João 13:6–8, encontramos Pedro resistindo quando Jesus se aproxima para lavar seus pés. Pedro estava disposto a servir ao Mestre, mas encontrou dificuldade em permitir que o Mestre o servisse. Jesus, porém, mostrou-lhe que receber aquele gesto também fazia parte do relacionamento que estava construindo com seus discípulos.",
+              "Precisamos compreender que receber não é necessariamente uma expressão de incapacidade. Também pode ser uma expressão de humildade, confiança e abertura para o cuidado de Deus, inclusive quando esse cuidado chega por meio de outras pessoas.",
+              "Uma vida próspera não é aquela em que conseguimos suprir todas as nossas necessidades sem depender de ninguém. É aquela em que desenvolvemos maturidade tanto para contribuir com a vida dos outros quanto para reconhecer quando precisamos ser fortalecidos.",
+              "Talvez hoje o Espírito Santo queira revelar que você aprendeu a ser forte para todos, mas ainda não aprendeu a reconhecer suas próprias necessidades. Talvez tenha desenvolvido a crença de que descansar, pedir ajuda ou compartilhar responsabilidades diminui seu valor.",
+              "Permita que o Pai transforme essa maneira de viver. Você não precisa estar permanentemente na posição de quem oferece, resolve e sustenta. Existe também um lugar no relacionamento com Deus em que você pode simplesmente receber.",
+              "Elias precisou ser alimentado antes de continuar sua jornada. Receber aquele cuidado não diminuiu seu chamado; fortaleceu-o para prosseguir."
+            ]
+          },
+          {
+            "title": "PERGUNTE AO SEU CORAÇÃO",
+            "kind": "questions",
+            "paragraphs": [
+              "Por que encontro dificuldade em pedir ou aceitar ajuda quando preciso?",
+              "Tenho associado meu valor à minha capacidade de trabalhar, produzir e suprir as necessidades dos outros?",
+              "Existe alguma responsabilidade que preciso aprender a compartilhar, em vez de continuar carregando sozinho?"
+            ]
+          },
+          {
+            "title": "PRÁTICA DO DIA",
+            "kind": "text",
+            "paragraphs": [
+              "Identifique uma necessidade pessoal que você tem negligenciado por estar excessivamente ocupado cuidando das necessidades dos outros. Permita-se receber ajuda ou dedicar atenção a essa necessidade, sem culpa."
+            ]
+          },
+          {
+            "title": "ORAÇÃO",
+            "kind": "text",
+            "paragraphs": [
+              "Pai, cura em mim a crença de que preciso ser forte o tempo todo. Renuncio à mentira de que reconhecer minhas necessidades diminui meu valor. Ensina-me a receber Teu cuidado, respeitar meus limites e descansar na minha identidade de filho amado.",
+              "Em nome de Jesus, amém."
+            ]
+          },
+          {
+            "title": "FRASE PARA LEVAR COM VOCÊ",
+            "kind": "takeaway",
+            "paragraphs": [
+              "A MATURIDADE NÃO ESTÁ APENAS NA CAPACIDADE DE CUIDAR, MAS TAMBÉM NA LIBERDADE DE PERMITIR QUE SEJAMOS CUIDADOS."
+            ]
+          }
+        ]
+      },
+      "2026-12-02": {
+        "format": "document",
+        "label": "OS SEGREDOS DE UMA VIDA PRÓSPERA — DEVOCIONAL | SEMANA 5 — DIA 3",
+        "title": "QUANDO NOSSO PADRÃO DE VIDA NÃO DEFINE QUEM SOMOS",
+        "sections": [
+          {
+            "title": "TEXTO-CHAVE",
+            "kind": "verse",
+            "paragraphs": [
+              "“Sei o que é passar necessidade e sei o que é ter fartura. Aprendi o segredo de viver contente em toda e qualquer situação, seja bem alimentado, seja com fome, tendo muito, ou passando necessidade. Tudo posso naquele que me fortalece.” (Filipenses 4:12–13)"
+            ]
+          },
+          {
+            "title": "PARA COMEÇAR",
+            "kind": "text",
+            "paragraphs": [
+              "Se você precisasse reduzir seu padrão de vida, o que isso representaria emocionalmente para você?",
+              "Para algumas pessoas, reorganizar as despesas e abrir mão de determinados confortos representa apenas uma adaptação financeira. Para outras, essa mesma experiência desperta sentimentos de inferioridade, vergonha e fracasso pessoal."
+            ]
+          },
+          {
+            "title": "DEVOCIONAL",
+            "kind": "text",
+            "paragraphs": [
+              "Na quinta mensagem da nossa série, aprendemos que Jacó atravessou diferentes circunstâncias financeiras e familiares ao longo de sua jornada. Saiu da casa de seu pai, trabalhou durante vinte anos para Labão e retornou à sua terra com família e muitos recursos. As condições de sua vida mudaram significativamente, mas a presença de Deus permaneceu com ele durante toda a caminhada.",
+              "Essa verdade nos conduz a uma dimensão importante da prosperidade do Reino: desenvolver maturidade para viver diferentes estações financeiras sem permitir que elas determinem nossa identidade.",
+              "Em Filipenses 4:11–13, Paulo revela que havia aprendido a viver tanto em situações de abundância quanto em períodos de necessidade. Observe que ele utiliza a palavra “aprendi”. O contentamento não era simplesmente uma característica natural de sua personalidade, mas uma capacidade desenvolvida ao longo de suas experiências com Deus.",
+              "É nesse contexto que encontramos uma das declarações mais conhecidas do apóstolo: “Tudo posso naquele que me fortalece”.",
+              "Paulo não estava afirmando que poderia conquistar tudo aquilo que desejasse. Estava reconhecendo que, em Cristo, encontrava forças para atravessar diferentes circunstâncias sem ser interiormente definido por elas.",
+              "Um dos segredos de uma vida próspera é desenvolver uma estrutura interior capaz de permanecer saudável mesmo quando as condições exteriores se modificam.",
+              "Imagine uma família que, durante alguns anos, desfrutou de uma condição financeira confortável, mas que, diante de uma mudança profissional, precisou reorganizar seu orçamento, substituir o carro por um modelo mais econômico e reduzir determinadas despesas.",
+              "Embora essas decisões sejam responsáveis, uma das pessoas da família começa a experimentar sentimentos de vergonha. Evita encontrar determinados amigos, sente-se constrangida ao falar sobre sua nova realidade e, para preservar a imagem que construiu, considera assumir dívidas que já não consegue sustentar.",
+              "Perceba que a dificuldade deixou de ser exclusivamente financeira. A mudança no padrão de vida passou a representar uma ameaça à sua identidade.",
+              "Isso pode acontecer quando aprendemos a associar nossa posição social, nossa dignidade e até mesmo o respeito que recebemos das pessoas àquilo que conseguimos possuir. Nesse caso, abrir mão de determinados bens pode produzir a sensação de que estamos perdendo não apenas recursos, mas também importância.",
+              "Quando nosso padrão de vida se torna parte da nossa identidade, podemos comprometer nossa saúde financeira tentando preservar uma imagem.",
+              "Em Tiago 1:9–10, encontramos uma verdade que confronta essa maneira de pensar. Tiago orienta o irmão de condição humilde a reconhecer sua elevada posição e o rico a reconhecer sua condição de humildade. O texto nos ensina que as diferenças econômicas não estabelecem a verdadeira posição de uma pessoa diante de Deus.",
+              "Essa compreensão nos proporciona liberdade para crescer financeiramente sem desenvolver sentimentos de superioridade e para atravessar períodos de redução financeira sem desenvolver sentimentos de inferioridade.",
+              "O contentamento bíblico não significa acomodação, ausência de ambição saudável ou desistência de novos projetos. Significa que podemos continuar trabalhando para melhorar nossas condições financeiras sem desprezar a estação que estamos vivendo.",
+              "Talvez hoje o Espírito Santo queira revelar que algumas das suas decisões financeiras não estão relacionadas às suas necessidades reais, mas à dificuldade de aceitar uma mudança na maneira como você acredita que será percebido pelas pessoas.",
+              "Permita que Deus cure a vergonha associada às suas limitações financeiras. Você não precisa sustentar uma aparência de prosperidade para preservar sua dignidade.",
+              "Assim como Paulo, precisamos aprender a viver tanto a abundância quanto os períodos de restrição, reconhecendo que nossa identidade em Cristo permanece intacta em ambas as circunstâncias."
+            ]
+          },
+          {
+            "title": "PERGUNTE AO SEU CORAÇÃO",
+            "kind": "questions",
+            "paragraphs": [
+              "Uma redução no meu padrão de vida despertaria em mim sentimentos de inferioridade ou fracasso?",
+              "Tenho assumido compromissos financeiros para preservar a imagem que desejo transmitir às pessoas?",
+              "Consigo reconhecer o valor da estação que estou vivendo enquanto trabalho por novas conquistas?"
+            ]
+          },
+          {
+            "title": "PRÁTICA DO DIA",
+            "kind": "text",
+            "paragraphs": [
+              "Identifique uma despesa ou um compromisso financeiro que você mantém principalmente para preservar sua imagem diante das pessoas. Reavalie essa decisão à luz da sua realidade financeira e da sua identidade em Cristo."
+            ]
+          },
+          {
+            "title": "ORAÇÃO",
+            "kind": "text",
+            "paragraphs": [
+              "Pai, cura em mim a vergonha associada às minhas limitações financeiras. Renuncio à mentira de que meu padrão de vida determina meu valor. Ensina-me a viver com contentamento, sabedoria e dignidade em cada estação, reconhecendo que minha identidade está firmada em Ti.",
+              "Em nome de Jesus, amém."
+            ]
+          },
+          {
+            "title": "FRASE PARA LEVAR COM VOCÊ",
+            "kind": "takeaway",
+            "paragraphs": [
+              "A VERDADEIRA PROSPERIDADE TAMBÉM SE REVELA NA LIBERDADE DE MUDAR NOSSO PADRÃO DE VIDA SEM PERDER A CONSCIÊNCIA DE QUEM SOMOS EM DEUS."
+            ]
+          }
+        ]
       }
     }
   },

@@ -574,5 +574,37 @@
       "model": "microsoft/mai-voice-2.1-flash",
       "voice": "pt-BR-Caio:MAI-Voice-2.1-Flash"
     }
+  },
+  "2026-12-01": {
+    "feminina": {
+      "src": "/audio/oracoes/2026-12-01-6ce95a71cbfc607a.mp3",
+      "text": "Pai, cura em mim a crença de que preciso ser forte o tempo todo. Renuncio à mentira de que reconhecer minhas necessidades diminui meu valor. Ensina-me a receber Teu cuidado, respeitar meus limites e descansar na minha identidade de filho amado.\n\nEm nome de Jesus, amém.",
+      "textHash": "64f68d0d597944bd21a8401bc82dad90b08e86c4adf22e21cb62a1479696de04",
+      "model": "microsoft/mai-voice-2.1-flash",
+      "voice": "pt-BR-Luana:MAI-Voice-2.1-Flash"
+    },
+    "masculina": {
+      "src": "/audio/oracoes/2026-12-01-4295fa630af8a45f.mp3",
+      "text": "Pai, cura em mim a crença de que preciso ser forte o tempo todo. Renuncio à mentira de que reconhecer minhas necessidades diminui meu valor. Ensina-me a receber Teu cuidado, respeitar meus limites e descansar na minha identidade de filho amado.\n\nEm nome de Jesus, amém.",
+      "textHash": "64f68d0d597944bd21a8401bc82dad90b08e86c4adf22e21cb62a1479696de04",
+      "model": "microsoft/mai-voice-2.1-flash",
+      "voice": "pt-BR-Caio:MAI-Voice-2.1-Flash"
+    }
+  },
+  "2026-12-02": {
+    "feminina": {
+      "src": "/audio/oracoes/2026-12-02-c0b1dc32a446aa0f.mp3",
+      "text": "Pai, cura em mim a vergonha associada às minhas limitações financeiras. Renuncio à mentira de que meu padrão de vida determina meu valor. Ensina-me a viver com contentamento, sabedoria e dignidade em cada estação, reconhecendo que minha identidade está firmada em Ti.\n\nEm nome de Jesus, amém.",
+      "textHash": "7ecb530b66786908b2b201a51bcd2c1ca98a27e8917e77fdd7c6664b920244c7",
+      "model": "microsoft/mai-voice-2.1-flash",
+      "voice": "pt-BR-Luana:MAI-Voice-2.1-Flash"
+    },
+    "masculina": {
+      "src": "/audio/oracoes/2026-12-02-48d447aa9a0eb803.mp3",
+      "text": "Pai, cura em mim a vergonha associada às minhas limitações financeiras. Renuncio à mentira de que meu padrão de vida determina meu valor. Ensina-me a viver com contentamento, sabedoria e dignidade em cada estação, reconhecendo que minha identidade está firmada em Ti.\n\nEm nome de Jesus, amém.",
+      "textHash": "7ecb530b66786908b2b201a51bcd2c1ca98a27e8917e77fdd7c6664b920244c7",
+      "model": "microsoft/mai-voice-2.1-flash",
+      "voice": "pt-BR-Caio:MAI-Voice-2.1-Flash"
+    }
   }
 }
