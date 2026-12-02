@@ -606,5 +606,37 @@
       "model": "microsoft/mai-voice-2.1-flash",
       "voice": "pt-BR-Caio:MAI-Voice-2.1-Flash"
     }
+  },
+  "2026-12-03": {
+    "feminina": {
+      "src": "/audio/oracoes/2026-12-03-d7c0fa530837ce36.mp3",
+      "text": "Pai, cura em mim as marcas das perdas que comprometeram minha capacidade de enxergar novas possibilidades. Renuncio à mentira de que aquilo que perdi determina os limites do meu futuro. Dá-me sabedoria para reconhecer os recursos que permanecem em mim e construir novas possibilidades contigo.\n\nEm nome de Jesus, amém.",
+      "textHash": "6fdbe2600d3fb0b8de4efb87f8f0caa714ff598633b7de0aac234c740d340ab4",
+      "model": "microsoft/mai-voice-2.1-flash",
+      "voice": "pt-BR-Luana:MAI-Voice-2.1-Flash"
+    },
+    "masculina": {
+      "src": "/audio/oracoes/2026-12-03-8a9e5afe88655432.mp3",
+      "text": "Pai, cura em mim as marcas das perdas que comprometeram minha capacidade de enxergar novas possibilidades. Renuncio à mentira de que aquilo que perdi determina os limites do meu futuro. Dá-me sabedoria para reconhecer os recursos que permanecem em mim e construir novas possibilidades contigo.\n\nEm nome de Jesus, amém.",
+      "textHash": "6fdbe2600d3fb0b8de4efb87f8f0caa714ff598633b7de0aac234c740d340ab4",
+      "model": "microsoft/mai-voice-2.1-flash",
+      "voice": "pt-BR-Caio:MAI-Voice-2.1-Flash"
+    }
+  },
+  "2026-12-04": {
+    "feminina": {
+      "src": "/audio/oracoes/2026-12-04-c38c65a08a7373a2.mp3",
+      "text": "Pai, revela os padrões financeiros que aprendi a considerar normais, mas que não correspondem à Tua verdade. Renuncio à continuidade desses antigos comportamentos. Renova minha mente e fortalece-me para estabelecer uma nova cultura financeira em minha vida e em minha família.\n\nEm nome de Jesus, amém.",
+      "textHash": "ea61681461e6a21b3f8e43bed0ce40cc1d1529b876016c89b097023081f40ddc",
+      "model": "microsoft/mai-voice-2.1-flash",
+      "voice": "pt-BR-Luana:MAI-Voice-2.1-Flash"
+    },
+    "masculina": {
+      "src": "/audio/oracoes/2026-12-04-d5d4875ee6f3afeb.mp3",
+      "text": "Pai, revela os padrões financeiros que aprendi a considerar normais, mas que não correspondem à Tua verdade. Renuncio à continuidade desses antigos comportamentos. Renova minha mente e fortalece-me para estabelecer uma nova cultura financeira em minha vida e em minha família.\n\nEm nome de Jesus, amém.",
+      "textHash": "ea61681461e6a21b3f8e43bed0ce40cc1d1529b876016c89b097023081f40ddc",
+      "model": "microsoft/mai-voice-2.1-flash",
+      "voice": "pt-BR-Caio:MAI-Voice-2.1-Flash"
+    }
   }
 }

@@ -5504,6 +5504,160 @@ export const devotionalWeeks: DevotionalWeek[] = [
             ]
           }
         ]
+      },
+      "2026-12-03": {
+        "format": "document",
+        "label": "OS SEGREDOS DE UMA VIDA PRÓSPERA — DEVOCIONAL | SEMANA 5 — DIA 4",
+        "title": "QUANDO UMA PERDA NÃO PRECISA DETERMINAR O NOSSO FUTURO",
+        "sections": [
+          {
+            "title": "TEXTO-CHAVE",
+            "kind": "verse",
+            "paragraphs": [
+              "“Vocês planejaram o mal contra mim, mas Deus o tornou em bem, para que hoje fosse preservada a vida de muitos.” (Gênesis 50:20)"
+            ]
+          },
+          {
+            "title": "PARA COMEÇAR",
+            "kind": "text",
+            "paragraphs": [
+              "Existe alguma perda financeira que ainda influencia a maneira como você enxerga suas possibilidades de crescimento?",
+              "Algumas pessoas conseguem superar materialmente determinadas perdas, mas continuam emocionalmente vinculadas àquilo que aconteceu. Reconstruíram parte daquilo que perderam, mas ainda não recuperaram a capacidade de acreditar em novas possibilidades."
+            ]
+          },
+          {
+            "title": "DEVOCIONAL",
+            "kind": "text",
+            "paragraphs": [
+              "Na quinta mensagem da nossa série, aprendemos que Jacó enfrentou anos de trabalho, injustiças e conflitos na casa de Labão. Entretanto, aquelas experiências não impediram a continuidade do propósito de Deus para sua vida.",
+              "Essa verdade nos conduz a uma nova dimensão da prosperidade do Reino: a capacidade de reconstruir sem permitir que as perdas do passado estabeleçam os limites do nosso futuro.",
+              "Encontramos uma expressão extraordinária desse princípio na trajetória de José. Vendido pelos próprios irmãos, levado ao Egito como escravo e posteriormente preso injustamente, José experimentou perdas que atingiram sua liberdade, seus relacionamentos e suas possibilidades de construir uma vida conforme havia imaginado.",
+              "Entretanto, quando foi colocado diante de Faraó, José demonstrou capacidade de interpretar uma situação, elaborar uma estratégia econômica e administrar os recursos necessários para enfrentar um período de fome.",
+              "As injustiças que havia sofrido não impediram que suas habilidades fossem colocadas a serviço de um novo propósito.",
+              "José perdeu condições importantes da sua vida, mas aquilo que perdeu não determinou tudo o que ainda poderia realizar.",
+              "Essa verdade precisa alcançar nossa relação com as perdas financeiras. Imagine alguém que investiu anos na construção de um negócio e, por circunstâncias desfavoráveis, precisou encerrá-lo. Depois dessa experiência, passou a interpretar toda sua trajetória profissional como um fracasso.",
+              "Ao considerar novas possibilidades de trabalho, desvaloriza o conhecimento adquirido, a experiência administrativa, os relacionamentos construídos e as habilidades que desenvolveu durante aqueles anos.",
+              "Essa pessoa perdeu um empreendimento, mas passou a viver como se também tivesse perdido sua capacidade de empreender.",
+              "Existe uma diferença entre perder aquilo que construímos e perder a capacidade de construir novamente. Entretanto, quando uma perda não é emocionalmente elaborada, podemos confundir essas duas realidades.",
+              "A alma permanece tão vinculada ao resultado que não foi alcançado que deixa de reconhecer os recursos interiores que foram desenvolvidos durante o processo.",
+              "Nem tudo o que foi construído durante uma experiência desaparece quando aquela experiência termina.",
+              "Em Gênesis 41:38–40, Faraó reconheceu em José discernimento e sabedoria, confiando-lhe a administração do Egito. José não recuperou exatamente a vida que possuía antes de ser vendido, mas encontrou uma nova possibilidade de exercer suas capacidades.",
+              "Isso nos ensina que a restauração nem sempre significa recuperar aquilo que perdemos. Em algumas situações, significa reconhecer o que permanece em nós e utilizar esses recursos para construir algo diferente.",
+              "A prosperidade do Reino não está limitada à recuperação de bens, posições ou oportunidades anteriores. Ela também se manifesta na capacidade de produzir novos frutos a partir daquilo que Deus desenvolveu em nós.",
+              "Talvez hoje o Espírito Santo queira revelar que você tem avaliado sua trajetória exclusivamente por aquilo que perdeu, sem reconhecer as habilidades, os conhecimentos e a maturidade que permanecem em sua vida.",
+              "Isso não significa negar a dor da perda nem afirmar que toda experiência negativa foi provocada por Deus. Significa reconhecer que aquilo que aconteceu não possui autoridade para determinar tudo o que ainda poderá acontecer.",
+              "Permita que o Pai restaure sua capacidade de reconhecer possibilidades. Você não precisa reconstruir exatamente a mesma história para voltar a prosperar."
+            ]
+          },
+          {
+            "title": "PERGUNTE AO SEU CORAÇÃO",
+            "kind": "questions",
+            "paragraphs": [
+              "Existe alguma perda financeira que passei a interpretar como perda da minha capacidade de prosperar?",
+              "Quais conhecimentos e habilidades desenvolvi durante experiências que considero malsucedidas?",
+              "Estou tão concentrado em recuperar aquilo que perdi que deixei de reconhecer novas possibilidades?"
+            ]
+          },
+          {
+            "title": "PRÁTICA DO DIA",
+            "kind": "text",
+            "paragraphs": [
+              "Identifique três habilidades que permaneceram em você depois de uma experiência de perda e reflita sobre como poderá utilizá-las em uma nova oportunidade."
+            ]
+          },
+          {
+            "title": "ORAÇÃO",
+            "kind": "text",
+            "paragraphs": [
+              "Pai, cura em mim as marcas das perdas que comprometeram minha capacidade de enxergar novas possibilidades. Renuncio à mentira de que aquilo que perdi determina os limites do meu futuro. Dá-me sabedoria para reconhecer os recursos que permanecem em mim e construir novas possibilidades contigo.",
+              "Em nome de Jesus, amém."
+            ]
+          },
+          {
+            "title": "FRASE PARA LEVAR COM VOCÊ",
+            "kind": "takeaway",
+            "paragraphs": [
+              "PERDER AQUILO QUE VOCÊ CONSTRUIU NÃO SIGNIFICA PERDER A CAPACIDADE QUE DEUS LHE DEU PARA CONSTRUIR NOVAMENTE."
+            ]
+          }
+        ]
+      },
+      "2026-12-04": {
+        "format": "document",
+        "label": "OS SEGREDOS DE UMA VIDA PRÓSPERA — DEVOCIONAL | SEMANA 5 — DIA 5",
+        "title": "QUANDO UMA NOVA ESTAÇÃO EXIGE O ABANDONO DE ANTIGAS PRÁTICAS",
+        "sections": [
+          {
+            "title": "TEXTO-CHAVE",
+            "kind": "verse",
+            "paragraphs": [
+              "“Disse, pois, Jacó à sua família e a todos os que estavam com ele: ‘Livrem-se dos deuses estrangeiros que estão entre vocês, purifiquem-se e troquem de roupa’.” (Gênesis 35:2)"
+            ]
+          },
+          {
+            "title": "PARA COMEÇAR",
+            "kind": "text",
+            "paragraphs": [
+              "Existem práticas financeiras que você continua reproduzindo simplesmente porque aprendeu a viver dessa maneira?",
+              "Podemos receber uma nova revelação sobre prosperidade, compreender os princípios do Reino e desejar viver de acordo com eles, mas continuar reproduzindo comportamentos que foram estabelecidos antes dessa transformação."
+            ]
+          },
+          {
+            "title": "DEVOCIONAL",
+            "kind": "text",
+            "paragraphs": [
+              "Na quinta mensagem da nossa série, acompanhamos a trajetória de Jacó desde seu primeiro encontro com Deus em Betel até seu retorno àquele lugar. Entretanto, existe um detalhe importante nessa história que merece nossa atenção.",
+              "Quando Deus orientou Jacó a retornar a Betel e construir um altar, Jacó reuniu sua família e ordenou que todos abandonassem os deuses estrangeiros que estavam entre eles. Em Gênesis 35:4, lemos que aqueles objetos foram entregues a Jacó, que os enterrou debaixo de uma grande árvore, perto de Siquém.",
+              "A família de Jacó carregava consigo elementos religiosos incompatíveis com a adoração exclusiva ao Senhor. Antes de prosseguir para Betel, precisava romper com aquelas práticas.",
+              "Esse acontecimento nos apresenta uma dimensão importante da maturidade espiritual: não basta reconhecer aquilo que Deus deseja estabelecer em nossa vida; precisamos também identificar aquilo que já não deve continuar fazendo parte dela.",
+              "Uma nova revelação precisa produzir mudanças concretas na maneira como vivemos.",
+              "Ao longo desta série, aprendemos diversos princípios sobre prosperidade, fidelidade, administração, honra e confiança em Deus. Entretanto, precisamos examinar se existem práticas financeiras que continuam sendo reproduzidas, mesmo depois de compreendermos que elas não correspondem aos valores do Reino.",
+              "Imagine alguém que cresceu em uma família na qual esconder informações financeiras do cônjuge era considerado normal. Compras eram realizadas em segredo, dívidas eram omitidas e decisões importantes eram tomadas sem diálogo.",
+              "Na vida adulta, essa pessoa pode reconhecer a importância da transparência no casamento e, ainda assim, continuar reproduzindo aquilo que aprendeu. Não necessariamente porque deseja enganar alguém, mas porque aquele comportamento se tornou uma maneira habitual de lidar com o dinheiro.",
+              "Existem padrões que permanecem em nossa vida não porque ainda concordamos conscientemente com eles, mas porque nunca decidimos interrompê-los.",
+              "Na psicologia, chamamos de normalização o processo pelo qual determinados comportamentos, quando vivenciados repetidamente, passam a ser percebidos como naturais. Aquilo que deveria ser questionado deixa de causar estranhamento porque sempre fez parte da nossa realidade.",
+              "Isso pode acontecer com a desorganização financeira, a falta de transparência, a informalidade nos compromissos, a negligência com as dívidas ou outras práticas aprendidas no ambiente familiar.",
+              "Aquilo que foi normalizado em nossa história não precisa continuar sendo o padrão da nossa vida.",
+              "Em Efésios 4:22–24, Paulo nos orienta a abandonar a antiga maneira de viver, sermos renovados no modo de pensar e nos revestirmos do novo homem.",
+              "Observe que a transformação envolve tanto abandonar antigos comportamentos quanto desenvolver uma nova maneira de agir. Não basta reconhecer que esconder informações financeiras é inadequado; precisamos aprender a estabelecer diálogos transparentes. Não basta reconhecer a desorganização; precisamos desenvolver novos hábitos de administração.",
+              "Assim como Jacó precisou retirar de sua casa aquilo que era incompatível com a consagração ao Senhor, também precisamos examinar quais práticas financeiras já não correspondem à revelação que recebemos.",
+              "Talvez hoje o Espírito Santo queira mostrar que algumas dificuldades financeiras não estão relacionadas à ausência de conhecimento, mas à permanência de comportamentos que você aprendeu a considerar normais.",
+              "Estamos chegando ao encerramento desta série. O desafio agora não é apenas guardar os ensinamentos recebidos, mas permitir que eles estabeleçam uma nova cultura financeira em nossa vida e em nossa família.",
+              "A verdadeira prosperidade também se manifesta quando temos maturidade para interromper padrões antigos e estabelecer práticas coerentes com os princípios do Reino."
+            ]
+          },
+          {
+            "title": "PERGUNTE AO SEU CORAÇÃO",
+            "kind": "questions",
+            "paragraphs": [
+              "Quais comportamentos financeiros aprendi em minha família e nunca questionei?",
+              "Existe alguma prática que continuo reproduzindo, mesmo reconhecendo que ela não corresponde aos princípios bíblicos?",
+              "Que novo comportamento preciso estabelecer para substituir esse antigo padrão?"
+            ]
+          },
+          {
+            "title": "PRÁTICA DO DIA",
+            "kind": "text",
+            "paragraphs": [
+              "Identifique uma prática financeira que precisa ser abandonada e estabeleça uma nova atitude para substituí-la a partir de hoje."
+            ]
+          },
+          {
+            "title": "ORAÇÃO",
+            "kind": "text",
+            "paragraphs": [
+              "Pai, revela os padrões financeiros que aprendi a considerar normais, mas que não correspondem à Tua verdade. Renuncio à continuidade desses antigos comportamentos. Renova minha mente e fortalece-me para estabelecer uma nova cultura financeira em minha vida e em minha família.",
+              "Em nome de Jesus, amém."
+            ]
+          },
+          {
+            "title": "FRASE PARA LEVAR COM VOCÊ",
+            "kind": "takeaway",
+            "paragraphs": [
+              "NÃO BASTA RECEBER UMA NOVA REVELAÇÃO SOBRE PROSPERIDADE; É PRECISO ABANDONAR AS PRÁTICAS QUE JÁ NÃO CORRESPONDEM À VERDADE REVELADA."
+            ]
+          }
+        ]
       }
     }
   },
