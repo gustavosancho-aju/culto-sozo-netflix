@@ -5658,6 +5658,165 @@ export const devotionalWeeks: DevotionalWeek[] = [
             ]
           }
         ]
+      },
+      "2026-12-05": {
+        "format": "document",
+        "label": "OS SEGREDOS DE UMA VIDA PRÓSPERA — DEVOCIONAL | SEMANA 5 — DIA 6",
+        "title": "QUE HERANÇA SUA PROSPERIDADE ESTÁ CONSTRUINDO?",
+        "sections": [
+          {
+            "title": "TEXTO-CHAVE",
+            "kind": "verse",
+            "paragraphs": [
+              "“Não os esconderemos dos nossos filhos; contaremos à próxima geração os louváveis feitos do Senhor, o seu poder e as maravilhas que fez.” (Salmos 78:4)"
+            ]
+          },
+          {
+            "title": "PARA COMEÇAR",
+            "kind": "text",
+            "paragraphs": [
+              "Se as próximas gerações da sua família reproduzissem a maneira como você se relaciona com o dinheiro, o trabalho e as conquistas materiais, que tipo de vida financeira elas desenvolveriam?",
+              "Normalmente, quando pensamos em deixar uma herança, consideramos os bens e recursos que desejamos transmitir. Entretanto, enquanto construímos nosso patrimônio, também estamos transmitindo crenças, valores e comportamentos que poderão influenciar gerações."
+            ]
+          },
+          {
+            "title": "DEVOCIONAL",
+            "kind": "text",
+            "paragraphs": [
+              "Na quinta mensagem da nossa série, aprendemos que Jacó retornou a Betel reconhecendo a fidelidade de Deus ao longo da sua trajetória. Entretanto, em Gênesis 35:3, encontramos um detalhe importante: Jacó compartilhou com sua família o testemunho do cuidado que havia experimentado.",
+              "Ele estava conduzindo sua família ao lugar onde havia recebido uma promessa e agora podia testemunhar sobre a fidelidade daquele que a havia feito.",
+              "Sua experiência com Deus não precisava permanecer restrita à sua história pessoal. Poderia tornar-se uma referência espiritual para aqueles que continuariam sua história.",
+              "O Salmo 78 amplia essa compreensão ao apresentar a responsabilidade de transmitir às próximas gerações o conhecimento dos feitos do Senhor, para que também aprendam a confiar Nele.",
+              "Uma das expressões mais maduras da prosperidade é transformar aquilo que aprendemos e experimentamos em uma herança capaz de orientar outras gerações.",
+              "Imagine uma família que conseguiu construir um patrimônio significativo ao longo dos anos. Os pais trabalharam intensamente para proporcionar aos filhos oportunidades que nunca tiveram. Entretanto, pouco ensinaram sobre administração, responsabilidade, generosidade e o valor do trabalho.",
+              "Os filhos receberam acesso aos recursos, mas não necessariamente desenvolveram a maturidade necessária para administrá-los.",
+              "Isso nos mostra que existe uma diferença entre transmitir prosperidade material e preparar pessoas para viverem uma vida próspera.",
+              "Também podemos transmitir às próximas gerações padrões emocionais que nunca foram questionados. Uma família pode ensinar seus filhos a relacionar sucesso financeiro à superioridade, a considerar o trabalho mais importante do que os relacionamentos ou a acreditar que demonstrar generosidade é uma forma de fraqueza.",
+              "Esses ensinamentos nem sempre são transmitidos por meio de palavras. Muitas vezes, são assimilados pela observação das atitudes, das conversas e das decisões financeiras que acontecem dentro de casa.",
+              "Nossos comportamentos financeiros também educam aqueles que convivem conosco.",
+              "Em Deuteronômio 6:6–7, Deus orientou os israelitas a ensinarem seus mandamentos aos filhos nas situações comuns da vida cotidiana. Os princípios divinos deveriam fazer parte das conversas e das experiências familiares.",
+              "Essa orientação nos ajuda a compreender que a formação de uma mentalidade próspera também acontece quando ensinamos, pelo exemplo, a administrar recursos, cumprir compromissos, reconhecer a provisão de Deus e utilizar nossas conquistas com responsabilidade.",
+              "Talvez você tenha recebido uma herança emocional e financeira marcada por comportamentos que não deseja transmitir. Entretanto, não precisa continuar reproduzindo tudo aquilo que recebeu.",
+              "Você pode tornar-se um ponto de transformação na história da sua família, estabelecendo uma cultura financeira diferente daquela em que cresceu.",
+              "E mesmo que você não tenha filhos, sua maneira de viver pode influenciar pessoas que convivem com você, aprendem com suas decisões e são alcançadas pelo seu testemunho.",
+              "A prosperidade do Reino não termina naquilo que conseguimos acumular durante nossa existência. Ela também se revela na qualidade dos princípios que permanecerão vivos naqueles que influenciamos."
+            ]
+          },
+          {
+            "title": "PERGUNTE AO SEU CORAÇÃO",
+            "kind": "questions",
+            "paragraphs": [
+              "Que mentalidade financeira tenho transmitido às pessoas por meio das minhas atitudes?",
+              "Quais padrões financeiros da minha história familiar não desejo transmitir às próximas gerações?",
+              "Além dos recursos materiais, que princípios e experiências com Deus desejo deixar como herança?"
+            ]
+          },
+          {
+            "title": "PRÁTICA DO DIA",
+            "kind": "text",
+            "paragraphs": [
+              "Escolha um princípio de prosperidade que aprendeu durante esta série e compartilhe-o com alguém, contando também como Deus tem transformado sua maneira de viver esse princípio."
+            ]
+          },
+          {
+            "title": "ORAÇÃO",
+            "kind": "text",
+            "paragraphs": [
+              "Pai, dá-me sabedoria para construir uma herança que ultrapasse os bens materiais. Que minhas atitudes transmitam fé, responsabilidade, honra e generosidade. Ajuda-me a interromper padrões que não correspondem à Tua verdade e a estabelecer um legado de prosperidade segundo o Teu Reino.",
+              "Em nome de Jesus, amém."
+            ]
+          },
+          {
+            "title": "FRASE PARA LEVAR COM VOCÊ",
+            "kind": "takeaway",
+            "paragraphs": [
+              "UMA VIDA VERDADEIRAMENTE PRÓSPERA NÃO SE MEDE APENAS PELO PATRIMÔNIO QUE DEIXAMOS, MAS TAMBÉM PELA MENTALIDADE QUE ESTABELECEMOS NAS PRÓXIMAS GERAÇÕES."
+            ]
+          }
+        ]
+      },
+      "2026-12-06": {
+        "format": "document",
+        "label": "OS SEGREDOS DE UMA VIDA PRÓSPERA — DEVOCIONAL | SEMANA 5 — DIA 7",
+        "title": "CRISTO — O VERDADEIRO TESOURO DE UMA VIDA PRÓSPERA",
+        "sections": [
+          {
+            "title": "TEXTO-CHAVE",
+            "kind": "verse",
+            "paragraphs": [
+              "“Mais do que isso, considero tudo como perda, comparado com a suprema grandeza do conhecimento de Cristo Jesus, meu Senhor.” (Filipenses 3:8)"
+            ]
+          },
+          {
+            "title": "PARA COMEÇAR",
+            "kind": "text",
+            "paragraphs": [
+              "Depois de tudo o que aprendemos durante esta série, o que significa, para você, ser uma pessoa verdadeiramente próspera?",
+              "Se nossa compreensão de prosperidade foi transformada pela Palavra de Deus, também precisamos desenvolver uma nova maneira de avaliar aquilo que realmente possui valor em nossa vida."
+            ]
+          },
+          {
+            "title": "DEVOCIONAL",
+            "kind": "text",
+            "paragraphs": [
+              "Durante estas cinco semanas, aprendemos que a prosperidade do Reino envolve muito mais do que conquistar recursos financeiros. Aprendemos sobre o governo do coração, a entrega, a administração, a fidelidade, a honra e a confiança na provisão de Deus.",
+              "Agora, ao encerrarmos esta jornada, precisamos compreender a revelação que sustenta todos esses princípios: Cristo não é simplesmente aquele que nos ensina a viver uma vida próspera. Ele é o maior tesouro dessa vida.",
+              "Em Filipenses 3, Paulo apresenta algumas das credenciais que anteriormente considerava importantes. Sua origem, sua formação religiosa, sua posição e seu zelo lhe conferiam reconhecimento dentro do ambiente em que vivia.",
+              "Entretanto, depois de conhecer Cristo, Paulo passou a avaliar todas essas coisas a partir de uma nova referência de valor.",
+              "Aquilo que anteriormente representava ganho já não ocupava a mesma posição diante da grandeza do conhecimento de Jesus.",
+              "Observe que Paulo não estava simplesmente aprendendo a abrir mão de determinadas conquistas. Ele havia encontrado algo de valor superior, que transformou sua maneira de avaliar todas as demais coisas.",
+              "O encontro com Cristo não transforma apenas aquilo que desejamos conquistar, mas também os critérios pelos quais atribuímos valor às nossas conquistas.",
+              "Essa revelação nos conduz a uma compreensão mais profunda da prosperidade.",
+              "Imagine alguém que recebe duas propostas profissionais. Uma delas oferece maior remuneração; a outra proporciona oportunidades de crescimento, desenvolvimento de habilidades e realização de um trabalho que possui significado para sua vida.",
+              "Uma mentalidade exclusivamente financeira avaliará essas possibilidades considerando principalmente quanto poderá ganhar. Uma mentalidade fundamentada nos valores do Reino considerará também o que cada oportunidade permitirá desenvolver, construir e realizar diante de Deus.",
+              "Isso não significa que escolher a proposta de maior remuneração seja necessariamente errado. Significa que o dinheiro deixou de ser o único critério utilizado para determinar o valor de uma oportunidade.",
+              "Existem pessoas que aprenderam a avaliar praticamente todas as experiências da vida pelo benefício financeiro que podem proporcionar. Relacionamentos, conhecimentos, oportunidades e até mesmo o envolvimento com as coisas de Deus passam a ser examinados a partir de uma lógica de vantagem pessoal.",
+              "Essa maneira de pensar pode produzir um empobrecimento da percepção de valor. A pessoa se torna capaz de reconhecer o preço das coisas, mas perde a capacidade de reconhecer a riqueza daquilo que não pode ser comprado.",
+              "Em Colossenses 2:3, Paulo afirma que em Cristo estão escondidos todos os tesouros da sabedoria e do conhecimento.",
+              "É a partir do relacionamento com Ele que aprendemos a reconhecer o verdadeiro valor das coisas, a discernir nossas escolhas e a estabelecer uma relação saudável com aquilo que possuímos.",
+              "Quando Cristo se torna nossa referência de valor, os recursos financeiros encontram seu verdadeiro lugar: deixam de ser a medida da vida e passam a ser instrumentos para vivê-la segundo os propósitos de Deus.",
+              "Na última mensagem da nossa série, vimos que Jacó retornou a Betel depois de muitos anos. Ele havia constituído família, adquirido recursos e atravessado diferentes circunstâncias. Entretanto, ao retornar, sua atitude foi construir um altar ao Senhor.",
+              "Aquele altar expressava o reconhecimento de que, acima de tudo o que havia conquistado, existia um Deus cuja presença e fidelidade haviam acompanhado sua história.",
+              "Essa também precisa ser a nossa conclusão.",
+              "Continuaremos trabalhando, planejando, administrando nossos recursos e buscando novas conquistas. Desejaremos crescer, desenvolver nossos talentos e ampliar nossa capacidade de contribuir com os propósitos do Reino.",
+              "Entretanto, nenhuma dessas conquistas poderá substituir a riqueza de conhecer Cristo e viver sob seu governo.",
+              "Talvez a maior transformação que esta série possa produzir em nós não seja apenas uma mudança na maneira como administramos nosso dinheiro, mas uma mudança naquilo que consideramos ser uma vida bem-sucedida.",
+              "Que, a partir de hoje, nossas conquistas materiais sejam acompanhadas pelo crescimento do nosso caráter, pelo aprofundamento da nossa comunhão com Deus e pela capacidade de expressar os valores do Reino em todas as áreas da nossa vida.",
+              "Porque, para Deus, prosperidade envolve muito mais do que ter. Envolve ser."
+            ]
+          },
+          {
+            "title": "PERGUNTE AO SEU CORAÇÃO",
+            "kind": "questions",
+            "paragraphs": [
+              "O que mudou na minha compreensão de prosperidade durante estas cinco semanas?",
+              "Quais critérios preciso transformar na maneira como avalio minhas oportunidades e conquistas?",
+              "Que decisões concretas demonstrarão que Cristo é a maior riqueza da minha vida?"
+            ]
+          },
+          {
+            "title": "PRÁTICA DO DIA",
+            "kind": "text",
+            "paragraphs": [
+              "Reserve um momento para agradecer a Deus por tudo o que aprendeu durante esta série. Escolha um princípio que precisa tornar-se permanente em sua vida financeira e consagre ao Senhor suas próximas decisões, seus projetos e suas conquistas."
+            ]
+          },
+          {
+            "title": "ORAÇÃO",
+            "kind": "text",
+            "paragraphs": [
+              "Pai, obrigado por tudo o que me ensinaste durante esta jornada. Que Cristo seja sempre o meu maior tesouro e a referência de todas as minhas escolhas. Consagro a Ti meu trabalho, meus recursos, meus projetos e minhas conquistas. Que minha prosperidade revele os valores do Teu Reino e glorifique o Teu nome.",
+              "Em nome de Jesus, amém."
+            ]
+          },
+          {
+            "title": "FRASE PARA LEVAR COM VOCÊ",
+            "kind": "takeaway",
+            "paragraphs": [
+              "A MAIOR RIQUEZA DE UMA VIDA PRÓSPERA NÃO ESTÁ NAQUILO QUE CONSEGUIMOS ACUMULAR, MAS EM CONHECER CRISTO E PERMITIR QUE ELE DETERMINE O VALOR E O PROPÓSITO DE TUDO O QUE CONQUISTAMOS."
+            ]
+          }
+        ]
       }
     }
   },

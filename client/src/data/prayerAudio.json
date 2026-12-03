@@ -638,5 +638,37 @@
       "model": "microsoft/mai-voice-2.1-flash",
       "voice": "pt-BR-Caio:MAI-Voice-2.1-Flash"
     }
+  },
+  "2026-12-05": {
+    "feminina": {
+      "src": "/audio/oracoes/2026-12-05-b32ea882d3508738.mp3",
+      "text": "Pai, dá-me sabedoria para construir uma herança que ultrapasse os bens materiais. Que minhas atitudes transmitam fé, responsabilidade, honra e generosidade. Ajuda-me a interromper padrões que não correspondem à Tua verdade e a estabelecer um legado de prosperidade segundo o Teu Reino.\n\nEm nome de Jesus, amém.",
+      "textHash": "b4b03dca681ca92800906c143b3cde453ef2ea9d07fc3a1a07254940d9334c07",
+      "model": "microsoft/mai-voice-2.1-flash",
+      "voice": "pt-BR-Luana:MAI-Voice-2.1-Flash"
+    },
+    "masculina": {
+      "src": "/audio/oracoes/2026-12-05-e6a92e9c47a87af0.mp3",
+      "text": "Pai, dá-me sabedoria para construir uma herança que ultrapasse os bens materiais. Que minhas atitudes transmitam fé, responsabilidade, honra e generosidade. Ajuda-me a interromper padrões que não correspondem à Tua verdade e a estabelecer um legado de prosperidade segundo o Teu Reino.\n\nEm nome de Jesus, amém.",
+      "textHash": "b4b03dca681ca92800906c143b3cde453ef2ea9d07fc3a1a07254940d9334c07",
+      "model": "microsoft/mai-voice-2.1-flash",
+      "voice": "pt-BR-Caio:MAI-Voice-2.1-Flash"
+    }
+  },
+  "2026-12-06": {
+    "feminina": {
+      "src": "/audio/oracoes/2026-12-06-c9706434fd0ca943.mp3",
+      "text": "Pai, obrigado por tudo o que me ensinaste durante esta jornada. Que Cristo seja sempre o meu maior tesouro e a referência de todas as minhas escolhas. Consagro a Ti meu trabalho, meus recursos, meus projetos e minhas conquistas. Que minha prosperidade revele os valores do Teu Reino e glorifique o Teu nome.\n\nEm nome de Jesus, amém.",
+      "textHash": "e4ccd27260a751acea138a645fcd74577dd6f7b8dc536ecc1c0886f1877ecded",
+      "model": "microsoft/mai-voice-2.1-flash",
+      "voice": "pt-BR-Luana:MAI-Voice-2.1-Flash"
+    },
+    "masculina": {
+      "src": "/audio/oracoes/2026-12-06-214e684ae71a603d.mp3",
+      "text": "Pai, obrigado por tudo o que me ensinaste durante esta jornada. Que Cristo seja sempre o meu maior tesouro e a referência de todas as minhas escolhas. Consagro a Ti meu trabalho, meus recursos, meus projetos e minhas conquistas. Que minha prosperidade revele os valores do Teu Reino e glorifique o Teu nome.\n\nEm nome de Jesus, amém.",
+      "textHash": "e4ccd27260a751acea138a645fcd74577dd6f7b8dc536ecc1c0886f1877ecded",
+      "model": "microsoft/mai-voice-2.1-flash",
+      "voice": "pt-BR-Caio:MAI-Voice-2.1-Flash"
+    }
   }
 }
