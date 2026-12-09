@@ -735,8 +735,12 @@ export const INITIAL_EPISODES: Episode[] = [
 ];
 
 // Helper to generate image URL
+const officialThumbnails: Record<string, string> = {
+  OThRyodGvNE: "https://i.ytimg.com/vi/OThRyodGvNE/hqdefault.jpg",
+};
+
 export const getThumbnailUrl = (videoId: string) => {
-  return `https://${THUMBNAIL_TEMPLATE.replace('{id}', videoId)}`;
+  return officialThumbnails[videoId] ?? `https://${THUMBNAIL_TEMPLATE.replace('{id}', videoId)}`;
 };
 
 /**
