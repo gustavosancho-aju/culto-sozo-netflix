@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T16:35:38.121Z",
+  "updatedAt": "2026-12-15T17:00:31.092Z",
   "source": "Cadastro editorial com vídeos e temas confirmados pelo responsável pelo site",
-  "latestVideoId": "OThRyodGvNE",
+  "latestVideoId": "cm_CV141DOc",
   "series": [
     {
       "id": "aprovados-2026",
@@ -64,6 +64,15 @@
       "youtubeVideoId": "OThRyodGvNE",
       "duracao": null,
       "descricaoCurta": "Semana 1: O QUE O ANO QUE PASSOU REVELOU SOBRE VOCÊ?"
+    },
+    {
+      "id": "preparados-para-o-novo-2026-ep2-cm_CV141DOc",
+      "serieId": "preparados-para-o-novo-2026",
+      "ordem": 2,
+      "titulo": "2ª SEMANA | O NOVO COMEÇA COM UMA ENTREGA | PREPARADOS PARA O NOVO?",
+      "youtubeVideoId": "cm_CV141DOc",
+      "duracao": null,
+      "descricaoCurta": "Semana 2: O NOVO COMEÇA COM UMA ENTREGA"
     }
   ]
 }

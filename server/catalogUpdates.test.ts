@@ -1,3 +1,4 @@
+import updates from "../data/catalogo-atualizacoes.json";
 import { describe, expect, it } from "vitest";
 import { latestPublishedVideo, mergePublishedEpisodes, mergePublishedSeries, publishedEpisodes, publishedSeries } from "./catalogUpdates";
 
@@ -32,8 +33,8 @@ describe("editorial catalog publication", () => {
   });
 
   it("allows a later successful synchronization to replace the new-video badge", () => {
-    expect(latestPublishedVideo(null)).toBe("OThRyodGvNE");
-    expect(latestPublishedVideo({ lastSyncAt: new Date("2026-12-08"), lastVideoId: "older-video" })).toBe("OThRyodGvNE");
-    expect(latestPublishedVideo({ lastSyncAt: new Date("2026-12-10"), lastVideoId: "later-video" })).toBe("later-video");
+    expect(latestPublishedVideo(null)).toBe("cm_CV141DOc");
+    expect(latestPublishedVideo({ lastSyncAt: new Date(Date.parse(updates.updatedAt) - 1), lastVideoId: "older-video" })).toBe("cm_CV141DOc");
+    expect(latestPublishedVideo({ lastSyncAt: new Date(Date.parse(updates.updatedAt) + 1), lastVideoId: "later-video" })).toBe("later-video");
   });
 });
