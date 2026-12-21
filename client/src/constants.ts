@@ -736,6 +736,7 @@ export const INITIAL_EPISODES: Episode[] = [
 
 // Helper to generate image URL
 const officialThumbnails: Record<string, string> = {
+  "DS9dQvk0-YU": "https://i.ytimg.com/vi/DS9dQvk0-YU/hqdefault.jpg",
   cm_CV141DOc: "https://i.ytimg.com/vi/cm_CV141DOc/hqdefault.jpg",
   OThRyodGvNE: "https://i.ytimg.com/vi/OThRyodGvNE/hqdefault.jpg",
 };

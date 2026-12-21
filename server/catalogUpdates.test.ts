@@ -32,9 +32,21 @@ describe("editorial catalog publication", () => {
     expect(result.filter(item => item.destaque)).toHaveLength(1);
   });
 
+  it("keeps December in order when the feed still lists week two as the first episode", () => {
+    const second = publishedEpisodes.find(item => item.youtubeVideoId === "cm_CV141DOc")!;
+    const synced = { ...second, id: "database-id", ordem: 1, descricaoCurta: "Semana 1" };
+    const episodes = mergePublishedEpisodes([synced], december.id);
+    expect(episodes.map(item => item.ordem)).toEqual([1, 2, 3]);
+    expect(episodes[1]).toMatchObject({ ...second, id: synced.id });
+    expect(latestPublishedVideo({
+      lastSyncAt: new Date(Date.parse(updates.updatedAt) + 1),
+      lastVideoId: synced.youtubeVideoId,
+    })).toBe("DS9dQvk0-YU");
+  });
+
   it("allows a later successful synchronization to replace the new-video badge", () => {
-    expect(latestPublishedVideo(null)).toBe("cm_CV141DOc");
-    expect(latestPublishedVideo({ lastSyncAt: new Date(Date.parse(updates.updatedAt) - 1), lastVideoId: "older-video" })).toBe("cm_CV141DOc");
+    expect(latestPublishedVideo(null)).toBe("DS9dQvk0-YU");
+    expect(latestPublishedVideo({ lastSyncAt: new Date(Date.parse(updates.updatedAt) - 1), lastVideoId: "older-video" })).toBe("DS9dQvk0-YU");
     expect(latestPublishedVideo({ lastSyncAt: new Date(Date.parse(updates.updatedAt) + 1), lastVideoId: "later-video" })).toBe("later-video");
   });
 });

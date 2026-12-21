@@ -11,7 +11,7 @@ import {
 } from "./db";
 import { runYouTubeSync } from "./youtubeSync";
 import { getYouTubeSyncStatus } from "./youtubeSyncStatus";
-import { latestPublishedVideo, mergePublishedEpisodes, mergePublishedSeries, publishedEpisodes, publishedSeries } from "./catalogUpdates";
+import { resolvePublishedEpisode, latestPublishedVideo, mergePublishedEpisodes, mergePublishedSeries, publishedEpisodes, publishedSeries } from "./catalogUpdates";
 import { z } from "zod";
 import { TRPCError } from "@trpc/server";
 import crypto from "crypto";
@@ -66,10 +66,10 @@ export const appRouter = router({
       .input(z.object({ id: z.string() }))
       .query(async ({ input }) => {
         const episode = await getEpisodeById(input.id);
-        if (episode) return episode;
+        if (episode) return resolvePublishedEpisode(episode);
         const published = publishedEpisodes.find(item => item.id === input.id);
         if (!published) return null;
-        return await getEpisodeByVideoId(published.youtubeVideoId) ?? published;
+        return resolvePublishedEpisode(await getEpisodeByVideoId(published.youtubeVideoId) ?? published);
       }),
 
     // Listar todos os episódios (para o select de depoimentos)

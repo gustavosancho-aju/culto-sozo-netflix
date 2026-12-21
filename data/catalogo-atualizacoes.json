@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T17:00:31.092Z",
+  "updatedAt": "2026-12-21T22:59:46.754Z",
   "source": "Cadastro editorial com vídeos e temas confirmados pelo responsável pelo site",
-  "latestVideoId": "cm_CV141DOc",
+  "latestVideoId": "DS9dQvk0-YU",
   "series": [
     {
       "id": "aprovados-2026",
@@ -73,6 +73,15 @@
       "youtubeVideoId": "cm_CV141DOc",
       "duracao": null,
       "descricaoCurta": "Semana 2: O NOVO COMEÇA COM UMA ENTREGA"
+    },
+    {
+      "id": "preparados-para-o-novo-2026-ep3-DS9dQvk0-YU",
+      "serieId": "preparados-para-o-novo-2026",
+      "ordem": 3,
+      "titulo": "3ª SEMANA | QUANDO A ESPERANÇA VENCE AS IMPOSSIBILIDADES | PREPARADOS PARA O NOVO?",
+      "youtubeVideoId": "DS9dQvk0-YU",
+      "duracao": null,
+      "descricaoCurta": "Semana 3: QUANDO A ESPERANÇA VENCE AS IMPOSSIBILIDADES"
     }
   ]
 }
